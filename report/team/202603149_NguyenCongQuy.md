@@ -16,6 +16,8 @@
 - [ ] T6: Hoàn thiện `ket-qua/decision.md` (giữ nguyên chuỗi `random.seed("NhomABCDE")`) và đối chiếu `root_cause`/quyết định với P1 trong `diagnosis.json`.
 - [ ] T7–T8: Đồng bộ `main` sau `lock-d25` rồi hoàn thiện báo cáo cá nhân & 3 câu Exit Ticket.
 
+Đối chiếu T6 sơ bộ trên lo5 có 6/10 box đủ bằng chứng để ghi kết quả. Trong đó có 2 E6 nặng, 1 E3 nhẹ và 3 box đạt ở các tiêu chí quan sát được. Bốn box còn lại cần kiểm tra thêm vị trí vật thể hoặc hướng từ các góc bị che. Ví dụ, `s02f33:p22` có cụm LiDAR dựng đứng ngay thân cây trên cam05/cam09, dù hộp ban đầu mang nhãn Cyclist.
+
 ## 2. Phiếu cá nhân
 
 Nhật ký P3 ghi ba lượt P4 mở box ở lo4 và hai lượt P4 xác minh ở lo3. Số liệu dưới đây lấy từ báo cáo T1 và chẩn đoán P1 (`0c26b6e`), cùng nhật ký kiểm định và sửa của P3 (`1332298`).
