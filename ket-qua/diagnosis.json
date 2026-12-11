@@ -2,70 +2,82 @@
   "group": "NhomABCDE",
   "lots": {
     "lo1": {
-      "flag": false,
-      "type": "L-NONE",
-      "scope": "",
-      "fix": {},
-      "evidence": "",
+      "flag": true,
+      "type": "L-XY",
+      "scope": "all",
+      "fix": {
+        "dx": -0.4,
+        "dy": 0.35
+      },
+      "evidence": "Tâm box lệch mặt bằng trên cả 3 lớp: Cyclist (n=64) median(dx,dy)=(+0.212,-0.239)m so với ~0 ở lo3-lo6; dịch (-0.40,+0.35) tăng điểm LiDAR trong box +45.5% Car (24900->36231), +63.3% Cyclist (5545->9057), +228.5% Pedestrian (158->519), E6 giảm còn 5/219, dư Cyclist (-0.013,-0.021)m (vd s04f15:p1 894->2788 pts, s05f39:p29 139->853 pts, s03f49:p7 158->448 pts).",
       "verdict": "Release",
-      "root_cause": "",
-      "opened": 0,
-      "final_file": ""
+      "root_cause": "quy trình",
+      "opened": 5,
+      "final_file": "lo1_fixed.json"
     },
     "lo2": {
       "flag": false,
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "",
+      "evidence": "Không có lỗi cả lô: Car (n=61) lwh=(4.39,1.83,1.56), base=-1.753 (lệch REF_BASE -0.013m, base-ground_z=+0.079m), E2=11%, E3=2%, E6=0%, XY gain +0.7%, Cyclist-Car <=8m ngược hướng 0/3 (0%); Bus chỉ có n=2 (<=50m) không đủ mẫu kết luận lỗi cả lô.",
       "verdict": "Release",
       "root_cause": "",
-      "opened": 0,
+      "opened": 3,
       "final_file": ""
     },
     "lo3": {
-      "flag": false,
-      "type": "L-NONE",
-      "scope": "",
-      "fix": {},
-      "evidence": "",
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.1416
+      },
+      "evidence": "Cyclist (n=38) ngược hướng 180 độ so với làn và xe cùng chiều: Cyclist-Car <=8m có 7/17 (41.2%) lệch >135° và chỉ 3/17 (17.6%) <45°; theo làn đường y<-2m Car đúng chiều 24/30 (0°) trong khi Cyclist ngược 9/10 (180°), làn y>2m Cyclist ngược 9/11 (0°) (vd s03f14:p17/p25 diff 177°, s03f45:p2/p3/p10 diff 172-178°); các chỉ số Z/Size/XY đều sạch.",
       "verdict": "Release",
-      "root_cause": "",
-      "opened": 0,
-      "final_file": ""
+      "root_cause": "model",
+      "opened": 5,
+      "final_file": "lo3_fixed.json"
     },
     "lo4": {
-      "flag": false,
-      "type": "L-NONE",
-      "scope": "",
-      "fix": {},
-      "evidence": "",
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.17,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "Car (n=135) bị co kích thước ~0.85-0.86x (giữ đáy): median lwh=(3.54,1.49,1.27) so với trung vị 4 lô PointPillars khác (4.05,1.73,1.49), tỉ lệ trong Bảng 4.3 = 0.0% (0/135), E3=35.6%; Cyclist (1.90,0.68,1.77) bình thường (in43=97%, E3=0%). Sau scale 1.17 (--keep-base): E3 giảm 35.6%->0.7%, in43 tăng 0%->64.4%, pts_in tăng 17763->40985 (+131%).",
       "verdict": "Release",
-      "root_cause": "",
-      "opened": 0,
-      "final_file": ""
+      "root_cause": "quy trình",
+      "opened": 5,
+      "final_file": "lo4_fixed.json"
     },
     "lo5": {
       "flag": false,
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "",
+      "evidence": "Không có lỗi cả lô: Car (n=123) lwh=(4.12,1.74,1.50), in43=69%, E3=0%, base-ground_z=+0.143m, XY gain +1.1%; Cyclist (n=49) in43=94%, base-ground_z=+0.026m, ngược hướng <=8m chỉ 3/23 (13.0%). Pedestrian (n=10) có base-ground_z=+0.494m do người trên vỉa hè/nhiễu ground_z (vd s01f40:p29 r=7m 353 pts), median base=-1.333 chỉ lệch REF_BASE +0.127m.",
       "verdict": "Release",
       "root_cause": "",
-      "opened": 0,
+      "opened": 3,
       "final_file": ""
     },
     "lo6": {
-      "flag": false,
-      "type": "L-NONE",
-      "scope": "",
-      "fix": {},
-      "evidence": "",
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {
+        "dz": -0.45
+      },
+      "evidence": "Toàn lô bị nâng cao độ z ~+0.45m: Car (n=128) base=-1.230 (+0.510m so với REF_BASE, +0.454m so với 4 lô khác), base-ground_z=+0.518m, E2=71%; Cyclist (n=59) base-ground_z=+0.555m, E2=68%; Pedestrian (n=5) E2=80% (vd s01f43:p19 +0.56m, s01f56:p11 +0.48m, s01f43:p23 +0.55m). Sau dz=-0.45: Car E2 giảm 71%->27%, tổng pts_in toàn lô đạt cực đại 45884.",
       "verdict": "Release",
-      "root_cause": "",
-      "opened": 0,
-      "final_file": ""
+      "root_cause": "cảm biến",
+      "opened": 5,
+      "final_file": "lo6_fixed.json"
     }
   }
 }
