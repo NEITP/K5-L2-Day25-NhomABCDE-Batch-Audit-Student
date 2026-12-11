@@ -9,9 +9,9 @@
 
 ## 1. Phần việc được phân công
 
-- [ ] T0: Tạo task CVAT `D25-NhomABCDE-lo5` trên máy phụ trách.
+- [x] T0 · Tạo [task CVAT `D25-NhomABCDE-lo5`](http://localhost:8080/tasks/33) trên máy phụ trách. Đã xác minh 182 cuboid trên 6 frame trong job 32.
 - [ ] T4: Vòng 1 đọc báo cáo `lo5` → Vòng 2 mở box & sửa `lo4` → Vòng 3 xác minh `lo3`.
-- [ ] T6: Rút mẫu QC trên máy chung với seed `NhomABCDE` (`python scripts/qc_sample.py draw data --group NhomABCDE --fixed ket-qua --out ket-qua/qc.csv`).
+- [ ] T6 · Chốt mẫu QC trên bản cuối của nhóm. Đã rút thử 60 box với seed `NhomABCDE` và khớp `pp_id` của cả 10 box lo5 trên CVAT (`python scripts/qc_sample.py draw data --group NhomABCDE --fixed ket-qua --out ket-qua/qc.csv`).
 - [ ] T6: Điều phối 5 máy chấm đủ ≥ 60 box (≥ 8 box/lô, không sửa `lot_sha256`), tổng hợp bằng `scripts/qc_sample.py summary`.
 - [ ] T6: Hoàn thiện `ket-qua/decision.md` (giữ nguyên chuỗi `random.seed("NhomABCDE")`) và đối chiếu `root_cause`/quyết định với P1 trong `diagnosis.json`.
 - [ ] T7–T8: Đồng bộ `main` sau `lock-d25` rồi hoàn thiện báo cáo cá nhân & 3 câu Exit Ticket.
