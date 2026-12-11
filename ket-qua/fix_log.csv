@@ -1,1 +1,5 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,lot,all,dx;dy,-0.40;+0.35,L-XY: toan lo dich mat bang so voi cum LiDAR (Cyclist median_xy=+0.174;-0.225m),220,pts_tot=30406; E6=18/219; cyc_xy=(+0.174;-0.225)m,pts_tot=45734; E6=5/219; cyc_xy=(-0.012;-0.029)m,s01f29:p33;s01f59:p10
+lo3,class,Cyclist,dyaw,3.1416,L-YAW: Cyclist bi xoay nguoc 180 deg so voi lan va Car cung chieu <=8m,38,cyc_opp_car_8m=7/17 (41.2%); s03f14:p25 diff=177.3 deg,cyc_opp_car_8m=3/17 (17.6%); s03f14:p25 diff=2.8 deg,s03f45:p29;s01f33:p6
+lo4,class,Car,scale_l;scale_w;scale_h;keep_base,1.17;1.17;1.17;true,L-SIZE: toan bo Car bi co ~0.85x giu day (in43=0.0% so voi ~60-69% o lo khac),135,med_lwh=3.54x1.49x1.27m; in43=0/135 (0.0%); E3=48/135 (35.6%); pts_tot=20981,med_lwh=4.14x1.74x1.49m; in43=82/135 (60.7%); E3=1/135 (0.7%); pts_tot=43826,s05f09:p5;s03f52:p15
+lo6,lot,all,dz,-0.45,L-Z: toan lo bay cao ~+0.45m so voi mat duong (Car E2=71.1%; Cyclist E2=67.8%),192,car_base=-1.230m; car_base_gz=+0.518m; car_E2=91/128 (71.1%); pts_tot=40497,car_base=-1.680m; car_base_gz=+0.068m; car_E2=35/128 (27.3%); pts_tot=45884,s03f57:p4;s04f47:p3
