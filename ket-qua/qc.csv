@@ -1,0 +1,76 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p4,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E6,nang,Cam01 và cam03 cho thấy mặt đường trống tại box; 29 điểm LiDAR chủ yếu sát mặt đường.
+lo1,s01f29,p22,Cyclist,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E6,nang,Cam05 và cam06 cùng đặt box trong tán cây; hình chiếu LiDAR cho bề mặt cây liên tục xuyên qua biên hộp.
+lo1,s01f29,p24,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E3,nhe,Cam05 thấy ô tô tương ứng; chiều rộng nằm ngoài khoảng của Car theo Bảng 4.3.
+lo1,s01f59,p15,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E3,nhe,"Cam09 thấy ô tô; cao 1,37 m dưới mốc 1,40 m của Bảng 4.3."
+lo1,s01f59,p25,Cyclist,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E3,nhe,"Dài 1,56 m dưới mốc 1,60 m. Vị trí gần xe hai bánh và có thân cây che một phần."
+lo1,s01f59,p29,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E3,nhe,Cam01 thấy ô tô bị xe khác che một phần; chiều dài và rộng ngoài khoảng của Car.
+lo1,s01f59,p41,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E4,nang,Cam07 thấy xe đạp và người tại vị trí gán Car; cam01 đối chiếu thấy cụm xe đạp cạnh gốc cây.
+lo1,s03f21,p18,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E4,nang,"Cam01, cam03 và cam07 thấy xe hai bánh trên vỉa hè tại box gán Car."
+lo1,s03f21,p24,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,OK,,"Cam09 và cam08 thấy xe đỏ đúng vị trí, 34 điểm trong hộp, chênh đáy ước tính +0,05 m."
+lo1,s03f49,p39,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,OK,,"Cam07 thấy ô tô và cụm 694 điểm có biên phù hợp; đáy lệch nền ước tính 0,13 m."
+lo1,s05f39,p3,Cyclist,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E6,nang,Cam01 và cam06 đặt hộp trong hàng rào cây; hình chiếu trên cho dải điểm nối tiếp ra ngoài hộp.
+lo1,s05f39,p22,Car,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E3,nhe,"Rộng 1,56 m dưới mốc 1,70 m của Car; cần soi thêm do bụi cây che phần lớn box."
+lo1,s05f39,p31,Cyclist,071ef9da5f90c117cc05e6ddf15e5e4d6b6621df9c24794c20e8e6989ddae797,P4,E6,nang,"Cam09 thấy thân cây đúng vị trí Cyclist; đáy hộp cách nền ước tính +0,65 m."
+lo2,s01f05,p3,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E3,nhe,"Chiều cao nằm ngoài khoảng Cyclist; ảnh bị bụi cây che, cần xem thêm lớp và hướng."
+lo2,s01f05,p12,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E3,nhe,"Cao 1,35 m dưới mốc 1,40 m của Cyclist; chỉ 15 điểm trong hộp."
+lo2,s01f44,p10,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E3,nhe,"Cam03 thấy xe; rộng 1,57 m dưới 1,70 m và dài 3,78 m dưới 3,80 m."
+lo2,s01f44,p15,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E3,nhe,Cam01 và cam06 thấy người đi xe hai bánh; chiều cao ngoài Bảng 4.3.
+lo2,s02f22,p14,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,OK,,"Cam08/cam09 thấy người trên xe hai bánh; LiDAR có 326 điểm, kích thước trong ngưỡng."
+lo2,s04f12,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E3,nhe,"Cam09 thấy ô tô thật; rộng 1,63 m dưới 1,70 m."
+lo2,s04f12,p9,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,OK,,"Cam07 và cam01 thấy ô tô trắng khớp hộp; 1860 điểm và chênh đáy ước tính +0,07 m."
+lo2,s04f12,p12,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E6,nang,Cam07 và cam08 cùng đặt hộp trên biển chắn; hình chiếu cạnh cho vệt điểm ngang của biên biển.
+lo2,s05f28,p5,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E3,nhe,"Cam09 thấy xe; rộng 2,20 m trên mốc 2,10 m."
+lo2,s05f28,p9,Bus,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E3,nhe,Cam07 và cam08 thấy xe dạng buýt bị che phần dưới; chiều dài ngoài khoảng Bus.
+lo2,s05f28,p20,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E6,nang,Cam09 đặt box trùng trụ cạnh lối sang đường; 31 điểm tạo dải dựng đứng tại đúng vị trí trụ.
+lo2,s05f28,p26,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P4,E6,nang,"Tâm Truck chỉ cách gốc LiDAR 0,22 m, hộp bao quanh gốc thu; các dải điểm kề gốc thuộc vùng xe thu dữ liệu."
+lo3,s01f33,p17,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E4,nang,"Cam01/cam03 chiếu vào thân ô tô bạc, không thấy Cyclist ứng với cụm điểm."
+lo3,s01f33,p20,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E6,nang,"Cam07 và cam08 cho thấy chậu cây, bó vỉa và vùng đường trống tại hộp Car."
+lo3,s03f14,p16,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E3,nhe,"Cam09 thấy ô tô; chiều dài 3,73 m thấp hơn 3,80 m."
+lo3,s03f45,p3,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E6,nang,Cam01 và cam07 cùng đặt hộp trên thân cây trong công viên; cụm LiDAR dựng đứng trùng thân cây.
+lo3,s03f45,p6,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E6,nang,"Cam01, cam03 và cam06 thấy hàng cây; chỉ 2 điểm rời trong hộp, không có cụm ô tô."
+lo3,s04f59,p13,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E3,nhe,"Rộng 1,67 m dưới 1,70 m; chưa có camera đủ rõ để đánh giá thêm lớp/hướng."
+lo3,s04f59,p15,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E4,nang,"Cam01/cam03 thấy những người đi xe hai bánh trong vùng gán Car, không thấy thân ô tô tương ứng."
+lo3,s05f12,p2,Pedestrian,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,OK,,"Cam08 và cam07 cho thấy người đi bộ, 38 điểm trong hộp, đáy khớp nền ước tính."
+lo3,s05f12,p4,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,OK,,"Cam06 thấy người trên xe hai bánh và cụm LiDAR phù hợp; lệch đáy 0,04 m."
+lo3,s05f12,p17,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,OK,,"Cam05/cam06 thấy xe hai bánh; kích thước đúng dải và đáy lệch −0,05 m."
+lo3,s05f24,p12,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E3,nhe,"Chiều rộng ngoài khoảng Car; cam08 và cam09 cho thấy xe máy cạnh vùng chiếu, cần tách lớp."
+lo3,s05f24,p22,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,OK,,"Cam01/cam03 thấy xe trắng tương ứng; kích thước trong dải, lệch đáy −0,13 m."
+lo3,s05f24,p23,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P4,E4,nang,"Cam07 thấy xe máy có người điều khiển tại vùng gán Car, không có thân ô tô tương ứng."
+lo4,s02f06,p9,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam01 thấy người đi xe hai bánh; cam07 có phương tiện khác che một phần, cụm chính vẫn nằm trong hộp."
+lo4,s02f06,p23,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam06 thấy ô tô bạc; cụm điểm và kích thước phù hợp, đáy lệch −0,08 m."
+lo4,s02f27,p14,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam01/cam03 thấy ô tô ứng với cụm 150 điểm; lệch đáy 0,15 m."
+lo4,s02f27,p19,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,E3,nhe,Chiều dài và rộng ngoài khoảng Car sau scale; cam08 và cam09 có vật che ở mép hộp.
+lo4,s03f52,p4,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,E6,nang,"Cam08 và cam09 cho thấy bụi cây và lan can tại vị trí hộp Car, không thấy thân xe."
+lo4,s03f52,p42,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam07 thấy ô tô trắng, 696 điểm và kích thước trong dải sau scale."
+lo4,s04f07,p7,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam01/cam06 thấy thân xe bị hàng rào che; hai cụm điểm nằm ở hai đầu hộp, đáy lệch −0,03 m."
+lo4,s04f07,p25,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,E3,nhe,Cam01 và cam03 thấy ô tô trắng; chiều rộng vẫn ngoài khoảng của Car sau scale.
+lo4,s04f27,p4,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,E3,nhe,"Cam09 thấy xe tối màu; chiều dài 3,57 m dưới 3,80 m."
+lo4,s04f27,p12,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam01/cam03/cam06 cho thấy ô tô tối, kích thước trong dải, đáy lệch nền ước tính +0,07 m."
+lo4,s05f09,p2,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam08/cam09 thấy xe tối màu; 347 điểm, đáy lệch 0,05 m."
+lo4,s05f09,p13,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"Cam05/cam08 thấy xe, phần thân khớp cụm 1211 điểm sau scale."
+lo4,s05f09,p15,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,E3,nhe,"Cam08/cam09 thấy xe; rộng 1,68 m dưới mốc 1,70 m."
+lo5,s01f18,p23,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nang,Cam08 và cam09 cho thấy tán cây và hàng cây thấp tại vị trí box Cyclist.
+lo5,s01f40,p36,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E3,nhe,"Car dài 3,74 m và rộng 1,64 m dưới ngưỡng 3,80 × 1,70 m; cam06 bị xe gần che."
+lo5,s02f33,p22,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nang,"Cam05/cam09 thấy thân cây và tán lá tại vị trí box; LiDAR cho cụm dựng đứng, đáy cao hơn nền 1,29 m."
+lo5,s04f13,p15,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,"Cam08/cam09 thấy xe trắng, kích thước 4,03 × 1,79 × 1,65 m và đáy lệch 0,18 m."
+lo5,s04f13,p20,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,"Cam08 và cam09 cùng thấy xe tối khớp hộp, 1005 điểm trong hộp."
+lo5,s04f13,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nang,Cam01/cam03/cam06 thấy vùng đường trống tại vị trí box và xe nằm xa hơn; chỉ 3 điểm rời trong hộp.
+lo5,s04f58,p2,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,"Cam01/cam03 thấy người trên xe hai bánh sau dải chắn; đáy lệch nền ước tính 0,20 m."
+lo5,s04f58,p14,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,nang,"Cam01 và cam08 cho thấy dải phân cách và phần đường trống tại box, chỉ 12 điểm."
+lo5,s04f58,p16,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,"Cam01/cam03 thấy người ngồi trên xe hai bánh; cụm 36 điểm, lệch đáy 0,15 m."
+lo5,s05f19,p9,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E3,nhe,"Chiều dài ngoài khoảng Car; cam05 và cam06 bị bụi cây che, cần xem thêm lớp."
+lo6,s01f43,p9,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,"Không có điểm LiDAR trong hộp; cam05 cho thấy vùng cây và đường, ô tô cam06 nằm ở lớp gần hơn."
+lo6,s01f43,p14,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E4,nang,"Cam01/cam07 thấy cụm xe đạp, người và cây tại vị trí box Car; không thấy ô tô tương ứng."
+lo6,s01f43,p18,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E3,nhe,"Chiều dài 3,73 m và rộng 1,69 m dưới Bảng 4.3; cây che, chưa kết luận lớp hay độ cao."
+lo6,s01f56,p22,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,OK,,"Cam01/cam03 thấy thân xe tối bên cạnh xe sáng; đáy lệch −0,01 m."
+lo6,s02f34,p14,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,"Cam01, cam03 và cam07 cùng chiếu vào cây và vỉa hè, không thấy ô tô tương ứng."
+lo6,s02f34,p22,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,"Cam08/cam09 thấy vỉa hè, cột/cây và mặt đường, không có ô tô tương ứng với cụm điểm hẹp."
+lo6,s03f57,p8,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,Cam05 và cam09 cùng cho thấy hàng cây tại hộp Car; 11 điểm chưa tạo cụm thân xe.
+lo6,s03f57,p12,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,OK,,"Cam09 thấy ô tô trắng khớp hộp; có 1275 điểm, lệch đáy ước tính +0,15 m."
+lo6,s03f57,p32,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,Cam07/cam08 thấy cột biển và hàng rào tại vị trí box Cyclist; cụm LiDAR cao trùng cột.
+lo6,s03f57,p38,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,Cam05 và cam09 đặt hộp trên hàng cây thấp ngoài đường; 39 điểm LiDAR theo dải hàng cây.
+lo6,s04f47,p8,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,OK,,"Cam07 thấy xe trắng, cụm 2745 điểm và kích thước phù hợp; lệch đáy 0,15 m."
+lo6,s04f47,p14,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,"Cam01/cam06 thấy tường phía sau, không thấy xe tại vị trí box; chỉ 2 điểm bên trong."
+lo6,s05f41,p23,Car,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E3,nhe,"Dài 3,72 m và rộng 1,63 m dưới Bảng 4.3; không có camera đủ rõ để đánh giá thêm."
+lo6,s05f41,p26,Cyclist,62f7498965b6214b55399720e0c0d9b1596086d74d7d91bcdf0866da86481980,P4,E6,nang,Cam08 và cam09 đặt hộp trùng cây trên dải phân cách; điểm LiDAR dựng đứng tại vị trí cây.

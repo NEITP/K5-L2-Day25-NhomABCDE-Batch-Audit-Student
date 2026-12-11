@@ -11,12 +11,12 @@
 
 - [x] T0 · Tạo [task CVAT `D25-NhomABCDE-lo5`](http://localhost:8080/tasks/33) trên máy phụ trách. Đã xác minh 182 cuboid trên 6 frame trong job 32.
 - [ ] T4: Vòng 1 đọc báo cáo `lo5` → Vòng 2 mở box & sửa `lo4` → Vòng 3 xác minh `lo3`.
-- [ ] T6 · Chốt mẫu QC trên bản cuối của nhóm. Đã rút thử 60 box với seed `NhomABCDE` và khớp `pp_id` của cả 10 box lo5 trên CVAT (`python scripts/qc_sample.py draw data --group NhomABCDE --fixed ket-qua --out ket-qua/qc.csv`).
-- [ ] T6: Điều phối 5 máy chấm đủ ≥ 60 box (≥ 8 box/lô, không sửa `lot_sha256`), tổng hợp bằng `scripts/qc_sample.py summary`.
-- [ ] T6: Hoàn thiện `ket-qua/decision.md` (giữ nguyên chuỗi `random.seed("NhomABCDE")`) và đối chiếu `root_cause`/quyết định với P1 trong `diagnosis.json`.
+- [x] T6 · Rút mẫu theo seed `NhomABCDE`, đối chiếu `pp_id` của 10 box lo5 trên CVAT và rút mẫu bổ sung.
+- [x] T6 · Soi 90 box bằng hình chiếu LiDAR và camera hiệu chuẩn, ghi 75 kết quả có đủ bằng chứng vào `ket-qua/qc.csv`. Mỗi lô có ít nhất 10 box đã chấm.
+- [x] T6 · Cập nhật `ket-qua/decision.md` và đối chiếu quyết định, nguyên nhân gốc với chẩn đoán P1. Phép sửa bốn lô dùng tham số trong nhật ký P3.
 - [ ] T7–T8: Đồng bộ `main` sau `lock-d25` rồi hoàn thiện báo cáo cá nhân & 3 câu Exit Ticket.
 
-Đối chiếu T6 sơ bộ trên lo5 có 6/10 box đủ bằng chứng để ghi kết quả. Trong đó có 2 E6 nặng, 1 E3 nhẹ và 3 box đạt ở các tiêu chí quan sát được. Bốn box còn lại cần kiểm tra thêm vị trí vật thể hoặc hướng từ các góc bị che. Ví dụ, `s02f33:p22` có cụm LiDAR dựng đứng ngay thân cây trên cam05/cam09, dù hộp ban đầu mang nhãn Cyclist.
+Đối chiếu T6 trên lo5 có 10 kết quả từ 15 box đã soi. Có 4 E6 nặng, 2 E3 nhẹ và 4 box đạt theo dấu hiệu quan sát được. Ví dụ, `s02f33:p22` có cụm LiDAR dựng đứng ngay thân cây trên cam05/cam09, dù hộp ban đầu mang nhãn Cyclist. Năm box chưa phân loại được ghi chú riêng vì vật bị che hoặc chưa đo được tâm vật thể.
 
 ## 2. Phiếu cá nhân
 
@@ -33,7 +33,7 @@ Nhật ký P3 ghi ba lượt P4 mở box ở lo4 và hai lượt P4 xác minh �
 
 **Thay đổi có căn cứ trong nhật ký:** Ba box Car do P4 mở ở lo4 củng cố đề xuất scale theo lớp và giữ đáy. Phần thay đổi quyết định cá nhân chờ xác nhận.
 
-**Tự đối chiếu sau T7:** Chờ kết quả buổi phản biện để ghi nhận thay đổi.
+**Điểm cần đối chiếu khi phản biện:** Ban đầu tôi chú ý lỗi cả lô. QC cho thấy lo5 vẫn có 4/10 box ma trong các box đã chấm, dù không có dấu hiệu lệch hình học đồng loạt. Tôi giữ Release theo quy tắc lỗi model lặp ở nhiều lô và ghi tỷ lệ theo mẫu đã chấm. Kết quả phản biện T7 chưa được ghi nhận.
 
 ## 3. Exit ticket
 
