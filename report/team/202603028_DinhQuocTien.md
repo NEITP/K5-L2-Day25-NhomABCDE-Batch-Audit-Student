@@ -13,8 +13,8 @@
 - [x] T1: Thực hiện đo mốc đối chiếu Day 24 (frame `s01f05`) và hoàn thiện `ket-qua/prelabel_report.md`.
 - [x] T2: Hoàn thiện `ket-qua/audit_plan.md` (tổng 40 lượt soi, có bảng `--counts` 6 lô), đạt `labkit --checkpoint plan`.
 - [x] T4: Hoàn thành phân tích Vòng 1 (`lo1, lo2`), Vòng 2 (`lo6`) và Vòng 3 (`lo5`) với số liệu & danh sách box cụ thể để đối chiếu CVAT.
-- [x] T6: Hoàn thiện bản `ket-qua/diagnosis.json` đủ 6 lô (`lo1`: `L-XY`, `lo2`: `L-NONE`, `lo3`: `L-YAW`, `lo4`: `L-SIZE`, `lo5`: `L-NONE`, `lo6`: `L-Z`); chờ ghép `lo*_fixed.json`, `audit_log.csv`, `qc.csv` từ P2–P4 để chạy `lock-d25` và `submit-d25`.
-- [ ] T7–T8: Đối chiếu đáp án Coach ở T7, cập nhật mục "điều tự đối chiếu sau T7", tạo `ket-qua/verdict_revised.json` nếu đổi phán quyết, merge 5 nhánh và đẩy tag `lock-d25` / `submit-d25`.
+- [x] T6: Hoàn thiện bản `ket-qua/diagnosis.json` đủ 6 lô (`lo1`: `L-XY`, `lo2`: `L-NONE`, `lo3`: `L-YAW`, `lo4`: `L-SIZE`, `lo5`: `L-NONE`, `lo6`: `L-Z`), đối chiếu khớp `6/6` `lot_sha256` giữa 4 tệp `_fixed.json` của P2 với `75` dòng `ket-qua/qc.csv` của P4, merge đủ 5 nhánh vào `main`, vượt qua `python -m labkit --checkpoint lock` và đẩy tag `lock-d25` (`0a96e89`).
+- [x] T7–T8 (phần cá nhân P1): Hoàn thiện báo cáo cá nhân, đối chiếu kết quả `batch_report_sau_sua.json` (`516 -> 395` cờ) và QC `75` box (`10–14` box/lô); chờ P3 điền báo cáo cá nhân và P5 chốt bản cuối `present.pdf` / `group_report.md` để merge và đóng tag `submit-d25`.
 
 ## 2. Phiếu cá nhân (điền trước T7, tự đối chiếu sau T7)
 
@@ -31,7 +31,7 @@
 Ban đầu thấy `lo5` có `Pedestrian (n=10)` bị `E2 = 70%` (`base - ground_z = +0,494 m`) và `in43 = 20%` nên dự định gắn cờ `Hold` hoặc sửa `dz` cho `Pedestrian` của `lo5`; nhưng sau khi kiểm tra sâu (`median base = -1,333 m` chỉ lệch `REF_BASE` `+0,127 m`, `s01f40:p29` có `353` điểm trên vỉa hè, trong khi `Car` và `Cyclist` đều sạch) đã đổi sang kết luận `lo5` là **`L-NONE`** và **`Release`** (không sửa để tránh làm hỏng box đúng).
 
 **Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu (sau T7):**
-*(Điền ngay trong 1 phút sau khi Coach công bố đáp án thật ở T7: đối chiếu riêng `lo3` `L-YAW` trên `Cyclist` sau khi soi ảnh camera và độ chính xác tham số sửa `lo1`/`lo4`/`lo6`.)*
+Sau khi đối chiếu đầy đủ `batch_report_sau_sua.json` (`516 → 395` cờ) và bảng QC `75` box của P4 (`lo1`: 13, `lo2`: 12, `lo3`: 13, `lo4`: 13, `lo5`: 10, `lo6`: 14; khớp `6/6` `lot_sha256`), điểm còn cần theo dõi chặt nhất là tỉ lệ box ma `E6` tự nhiên của PointPillars xuất hiện ở cả các lô sau sửa (`lo6`: `8/14`, `lo1`: `4/13`, `lo5`: `4/10`, `lo2`: `3/12`) và `10/27` cặp `Cyclist–Car` lệch hướng ở `lo6`. Nhóm giữ `Release` cho cả 6 lô theo đúng quy tắc trong `README.md` (vì 4 lỗi hình học cả lô `L-XY`, `L-YAW`, `L-SIZE`, `L-Z` đều đã gỡ sạch và xác minh độc lập, còn `E6` lặp chung trên nhiều lô của model đã được lập phiếu `TK-2`), đồng thời ghi nhận rõ các chỉ số này để giải trình thẳng thắn khi phản biện thay vì che giấu. Ngoài ra đã đồng bộ lại con số `in43` sau sửa của `lo4` từ `64,4%` (ứng với `1,1765x`) về đúng **`60,7%` (`82/135`)** đo trực tiếp trên `lo4_fixed.json` (`1,17x`).
 
 ## 3. Exit ticket
 
