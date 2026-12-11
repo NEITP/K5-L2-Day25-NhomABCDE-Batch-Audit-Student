@@ -1,0 +1,27 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s04f15,p1,Car,2,P2,Y,E7,nang,lot,Y,BEV tam box lech mat bang (+0.40;-0.35)m so voi cum LiDAR (894 pts)
+lo1,s05f39,p29,Car,2,P2,Y,E7,nang,lot,Y,BEV tam box lech cung huong (+0.40;-0.35)m (139 pts)
+lo1,s03f49,p7,Cyclist,2,P2,Y,E7,nang,lot,Y,Cyclist r=7.9m lech XY cung dau voi Car (158 pts)
+lo1,s01f29,p33,Car,3,P3,Y,OK,,lot,Y,xac minh sau sua dx=-0.40 dy=+0.35: box om sat cum diem (1113->1760 pts)
+lo1,s01f59,p10,Car,3,P3,Y,OK,,lot,Y,xac minh sau sua dx=-0.40 dy=+0.35: khop LiDAR (343->851 pts)
+lo2,s01f05,p15,Car,2,P2,Y,OK,,box,N,r=14.3m lwh=3.81x1.69x1.58m base=-1.82m gz=-1.73m 256 pts khop chuan
+lo2,s01f44,p19,Cyclist,2,P2,Y,OK,,box,N,r=11.1m lwh=1.63x0.81x1.54m base=-1.24m gz=-1.43m 374 pts khop chuan
+lo2,s01f05,p8,Truck,3,P3,Y,OK,,box,N,r=21.9m lwh=5.69x2.46x2.84m base=-1.72m 648 pts xac nhan lo2 L-NONE
+lo3,s03f14,p25,Cyclist,2,P3,Y,E1,nang,class,Y,camera+BEV Cyclist r=26.6m nguoc dau 177.3 deg so voi Car p4 cung lan
+lo3,s03f14,p17,Cyclist,2,P3,Y,E1,nang,class,Y,camera+BEV Cyclist r=27.1m nguoc dau 177.1 deg so voi Car p4 cung lan
+lo3,s03f45,p3,Cyclist,2,P3,Y,E1,nang,class,Y,camera+BEV Cyclist r=22.7m nguoc dau 175.7 deg so voi Car p39 cung lan
+lo3,s03f45,p29,Cyclist,3,P4,Y,OK,,class,Y,xac minh sau sua dyaw=+3.1416: lech yaw voi Car p39 giam 172.0->8.0 deg
+lo3,s01f33,p6,Cyclist,3,P4,Y,OK,,class,Y,xac minh sau sua dyaw=+3.1416: lech yaw voi Car p31 giam 165.0->15.0 deg
+lo4,s04f27,p7,Car,2,P4,Y,E3,nang,class,Y,r=6.5m score=0.9173 Car co nho 3.92x1.57x1.23m thua nhieu diem LiDAR ngoai hop
+lo4,s03f52,p13,Car,2,P4,Y,E3,nang,class,Y,r=8.3m dinh co E3 3.84x1.52x1.16m bi co ~0.85x (chi 251 pts)
+lo4,s04f07,p6,Car,2,P4,Y,E3,nang,class,Y,r=5.0m Car co nho 4.06x1.58x1.29m giu day khop mat duong nhung thieu cao+rong
+lo4,s05f09,p5,Car,3,P5,Y,OK,,class,Y,xac minh sau scale 1.17 keep_base: lwh 4.00x1.52x1.24->4.68x1.78x1.45m (1160->2403 pts)
+lo4,s03f52,p15,Car,3,P5,Y,OK,,class,Y,xac minh sau scale 1.17 keep_base: lwh 3.55x1.55x1.28->4.15x1.81x1.50m (361->966 pts)
+lo5,s01f40,p5,Car,2,P5,Y,OK,,box,N,r=3.3m lwh=4.29x1.74x1.46m base=-1.72m gz=-1.81m 1710 pts khop chuan
+lo5,s01f18,p13,Cyclist,2,P5,Y,OK,,box,N,r=16.8m lwh=1.90x0.69x1.76m base=-1.07m gz=-0.97m 323 pts khop chuan
+lo5,s01f40,p29,Pedestrian,3,P1,Y,OK,,box,N,r=7.0m 353 pts dung via he nen base-gz=+0.44m nhung base=-1.29m hop ly xac nhan lo5 L-NONE
+lo6,s01f43,p19,Car,2,P1,Y,E2,nang,lot,Y,view Side r=6.4m score=0.9317 day box bay cao base=-1.30m vs gz=-1.86m (+0.56m)
+lo6,s01f56,p11,Car,2,P1,Y,E2,nang,lot,Y,view Side r=9.2m day box bay cao base=-1.33m vs gz=-1.81m (+0.48m)
+lo6,s01f43,p23,Cyclist,2,P1,Y,E2,nang,lot,Y,view Side r=9.5m Cyclist cung bay cao base=-0.90m vs gz=-1.45m (+0.55m)
+lo6,s03f57,p4,Car,3,P2,Y,OK,,lot,Y,xac minh sau sua dz=-0.45: base -1.29->-1.74m sat gz=-1.79m (887->966 pts)
+lo6,s04f47,p3,Car,3,P2,Y,OK,,lot,Y,xac minh sau sua dz=-0.45: base -1.26->-1.71m sat gz=-1.84m (1071->1174 pts)
