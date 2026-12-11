@@ -9,12 +9,12 @@
 
 ## 1. Phần việc được phân công
 
-- [x] T0: Giải nén `d25-lots.enc` vào `data/` trên máy chung, chạy `check_setup.py --data data --counts` (chờ bật CVAT local để tạo task `lo1, lo2`).
+- [x] T0: Giải nén `d25-lots.enc` vào `data/` trên máy chung, chạy `check_setup.py --data data --counts` và phân phối gói dữ liệu cho cả nhóm.
 - [x] T1: Thực hiện đo mốc đối chiếu Day 24 (frame `s01f05`) và hoàn thiện `ket-qua/prelabel_report.md`.
 - [x] T2: Hoàn thiện `ket-qua/audit_plan.md` (tổng 40 lượt soi, có bảng `--counts` 6 lô), đạt `labkit --checkpoint plan`.
 - [x] T4: Hoàn thành phân tích Vòng 1 (`lo1, lo2`), Vòng 2 (`lo6`) và Vòng 3 (`lo5`) với số liệu & danh sách box cụ thể để đối chiếu CVAT.
 - [x] T6: Hoàn thiện bản `ket-qua/diagnosis.json` đủ 6 lô (`lo1`: `L-XY`, `lo2`: `L-NONE`, `lo3`: `L-YAW`, `lo4`: `L-SIZE`, `lo5`: `L-NONE`, `lo6`: `L-Z`), đối chiếu khớp `6/6` `lot_sha256` giữa 4 tệp `_fixed.json` của P2 với `75` dòng `ket-qua/qc.csv` của P4, merge đủ 5 nhánh vào `main`, vượt qua `python -m labkit --checkpoint lock` và đẩy tag `lock-d25` (`0a96e89`).
-- [x] T7–T8 (phần cá nhân P1): Hoàn thiện báo cáo cá nhân, đối chiếu kết quả `batch_report_sau_sua.json` (`516 -> 395` cờ) và QC `75` box (`10–14` box/lô); chờ P3 điền báo cáo cá nhân và P5 chốt bản cuối `present.pdf` / `group_report.md` để merge và đóng tag `submit-d25`.
+- [x] T7–T8: Hoàn thiện báo cáo cá nhân, đối chiếu kết quả `batch_report_sau_sua.json` (`516 -> 395` cờ) và QC `75` box (`10–14` box/lô), tổng hợp bản chốt `present.pdf` (5 slide, 0 ảnh), `group_report.md` và `5/5` báo cáo cá nhân lên `main`, vượt qua `python -m labkit --checkpoint submit` và đóng tag `submit-d25`.
 
 ## 2. Phiếu cá nhân (điền trước T7, tự đối chiếu sau T7)
 
